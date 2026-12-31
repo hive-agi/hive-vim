@@ -7,10 +7,9 @@ name: release
 # the number (bump -> changelog -> commit -> tag -> deploy).
 # Secrets (hive-agi org): CLOJARS_USERNAME, CLOJARS_DEPLOY_TOKEN.
 #
-# The default branch of this repo is master, not main.
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'src/**'
       - 'resources/**'
