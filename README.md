@@ -53,3 +53,13 @@ clojure -Sdeps "$(cat local.deps.edn)" -M:test   # also the hive-vessel e2e
 The end-to-end tests start a real Vim inside tmux and skip when vim or tmux is
 missing. hive-vessel is unpublished, so it arrives through an untracked
 `local.deps.edn`; without it, the vessel e2e skips too.
+
+<!-- addon-links:start -->
+## Connected addons
+
+These addons build on it:
+
+- [hive-olympus-vim](https://github.com/hive-agi/hive-olympus-vim): Olympus in Vim: a manifest-only hive-olympus harness brick over hive.vim
+
+The [whole graph](https://github.com/hive-agi/.github/blob/main/skills/hive-addons/references/graph.md) shows how all hive addons connect.
+<!-- addon-links:end -->
