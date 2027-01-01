@@ -1,5 +1,14 @@
 # hive-vim
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-vim.svg)](https://clojars.org/io.github.hive-agi/hive-vim)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-vim)](https://cljdoc.org/d/io.github.hive-agi/hive-vim/CURRENT)
+[![release](https://github.com/hive-agi/hive-vim/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-vim/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Vim vessel addon for hive.
 
 **Actions are standardized by [hive-vessel](../hive-vessel).** An addon emits an
